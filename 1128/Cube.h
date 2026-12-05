@@ -1,22 +1,34 @@
 #pragma once
-#include"DxLib.h"
+
+#include "DxLib.h"
+
 class Cube
 {
 private:
-	VECTOR position;
-	VECTOR initalPosition;
+    // 現在位置
+    VECTOR position;
 
-	float size;
-	unsigned int color;
+    // 初期位置
+    VECTOR initialPosition;
+
+    // 大きさ
+    float size;
+
+    // 色
+    unsigned int color;
+
 public:
-	Cube(VECTOR position, float size, unsigned int color);
+    Cube(VECTOR position, float size, unsigned int color);
 
-	void Move(float x, float y, float z);
+    // 行列を使った移動
+    void Move(float x, float y, float z);
 
-	void Draw() const;
+    // 描画
+    void Draw() const;
 
-	void Reset();
+    // 初期位置に戻す
+    void Reset();
 
-	VECTOR GetPosition() const;
+    // 現在位置を取得
+    VECTOR GetPosition() const;
 };
-
